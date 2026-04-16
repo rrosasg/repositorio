@@ -10,4 +10,11 @@ public class ArrayOperaciones {
         }
         System.out.println("Array rellenado con éxito.");
     }
+
+public void sumararray() {
+        int suma = 0;
+        for (int n : numeros) { suma += n; }
+        System.out.println("Suma: " + suma);
+    }
+
 }
