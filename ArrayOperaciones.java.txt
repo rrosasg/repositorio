@@ -26,4 +26,19 @@ public void nuevomeodo2() {
     }
 }
 
+public void imprimirarray() {
+        for (int n : numeros) {
+            System.out.print(n + " ");
+        }
+        System.out.println();
+    }
+
+public void nuevomeodo1() {
+	System.out.println("Hola, Hello");
+    }
+
+public void nuevomeodo2() {
+	System.out.println("Adiós, Bye");
+    }
+}
 
