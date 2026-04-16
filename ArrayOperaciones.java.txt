@@ -17,4 +17,13 @@ public void sumararray() {
         System.out.println("Suma: " + suma);
     }
 
+public void nuevomeodo1() {
+	System.out.println("Números, 12345");
+    }
+
+public void nuevomeodo2() {
+	System.out.println("Letras, abcde");
+    }
 }
+
+
