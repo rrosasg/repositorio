@@ -10,4 +10,12 @@ public class ArrayOperaciones {
         }
         System.out.println("Array rellenado con éxito.");
     }
+
+
+public void imprimirarray() {
+        for (int n : numeros) {
+            System.out.print(n + " ");
+        }
+        System.out.println();
+    }
 }
